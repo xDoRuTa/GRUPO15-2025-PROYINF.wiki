@@ -1,1 +1,11 @@
-El objetivo principal de este proyecto consiste en la creación de una página web para que los alumnos de 7°básico hasta IV° Medio, en la cuál puedan practicar para la prueba de admisión a la educación superior (PAES). Para ello, se busca la implementación de un sistema en el cuál se puedan subir preguntas y/o ensayos propuestos por el personal docente, para conseguirlo se plantea la creación de un banco de preguntas que permita tener un historial con preguntas las cuales pueden salir en ensayos. También se busca implementar un sistema de medición del rendimiento, ello para un mejor desarrollo de las preguntas, y ultimadamente, para beneficio del alumno.
+El objetivo principal de este proyecto es desarrollar una página web orientada a estudiantes de 7° básico a IV° medio, que les permita practicar de forma autónoma y guiada para la prueba de admisión a la educación superior (PAES).
+
+Para ello, se plantea:
+
+* La implementación de un sistema que permita a docentes subir ensayos y preguntas.
+
+* La creación de un banco de preguntas reutilizable, organizado por categorías.
+
+* Un sistema de medición de rendimiento individual, con comparativas y retroalimentación personalizada.
+
+El cumplimiento de estos objetivos permitirá mejorar la preparación de los estudiantes, optimizar la labor docente en la creación de materiales, y entregar métricas claras sobre el progreso académico.
