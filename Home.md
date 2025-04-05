@@ -1,1 +1,5 @@
-Welcome to the GRUPO15-2025-PROYINF wiki!
+Bienvenido a la Wiki!
+Contenido:
+* Objetivos y criterios de éxito
+* Actores relevantes y Diagrama de contexto
+* [Modelo de dominio]()
