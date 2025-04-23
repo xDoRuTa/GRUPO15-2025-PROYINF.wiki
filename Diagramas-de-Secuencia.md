@@ -1,1 +1,1 @@
-a
+A continuación, se presentan nuestros diagramas de secuencia, cada uno basado en su respectiva historia de usuario:
