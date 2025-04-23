@@ -9,3 +9,9 @@ Para ello, se plantea:
 * Un sistema de medición de rendimiento individual, con comparativas y retroalimentación personalizada.
 
 El cumplimiento de estos objetivos permitirá mejorar la preparación de los estudiantes, optimizar la labor docente en la creación de materiales, y entregar métricas claras sobre el progreso académico.
+
+Las metas que se buscan lograr:
+
+* Un incremento en los puntajes de los alumnos que rindan los ensayos, con un aumento promedio del 10%
+
+* Reducir en un 33% el tiempo que los docentes invierten en crear materiales de preparación, mediante herramientas automatizadas de carga y reutilización de preguntas.
