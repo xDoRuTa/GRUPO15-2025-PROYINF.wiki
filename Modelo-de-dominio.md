@@ -1,2 +1,2 @@
 Aquí va el modelo de dominio:
-![Modelo de dominio (1)](https://github.com/user-attachments/assets/45dcb4ad-04bc-4e6c-88d1-ec39e5e228e2)
+![Modelo de dominio (2)](https://github.com/user-attachments/assets/2578abbc-2ac0-4432-be96-e85e59db0d0e)
