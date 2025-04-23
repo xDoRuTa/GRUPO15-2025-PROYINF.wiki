@@ -10,7 +10,7 @@ Para ello, se plantea:
 
 El cumplimiento de estos objetivos permitirá mejorar la preparación de los estudiantes, optimizar la labor docente en la creación de materiales, y entregar métricas claras sobre el progreso académico.
 
-Las metas que se buscan lograr:
+Las metas que se buscan lograr en base a nuestros objetivos:
 
 * Un incremento en los puntajes de los alumnos que rindan los ensayos, con un aumento promedio del 10%
 
