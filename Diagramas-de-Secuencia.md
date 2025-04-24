@@ -2,7 +2,7 @@ A continuación, se presentan nuestros diagramas de secuencia, cada uno basado e
 
 Diagrama de Secuencia (Historia Usuario 1)
 
-![image](https://github.com/user-attachments/assets/4b9fa0b9-c92c-4ced-b5e4-2955f40b6515)
+![image](https://github.com/user-attachments/assets/658bd8e3-e76f-4b2b-9d2b-64673a684692)
 
 
 Diagrama de Secuencia (Historia Usuario 2)
