@@ -7,4 +7,6 @@ Diagrama de Secuencia (Historia Usuario 1)
 
 Diagrama de Secuencia (Historia Usuario 2)
 
+![image](https://github.com/user-attachments/assets/06235f7b-db7b-4d7d-bb40-119151491857)
+
 Diagrama de Secuencia (Historia Usuario 3)
