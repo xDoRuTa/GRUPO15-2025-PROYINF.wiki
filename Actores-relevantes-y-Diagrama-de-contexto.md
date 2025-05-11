@@ -1,6 +1,6 @@
 A continuación, se muestra nuestro diagrama de contexto del proyecto:
 
-![Diagrama de contexto (1)](https://github.com/user-attachments/assets/8186a82e-6a35-469f-94e4-e60b1ff8384e)
+![Diagrama de contexto (2)](https://github.com/user-attachments/assets/51dc32a0-ce93-42f5-aab7-ed485780b8f0)
 
 Se consideran los siguientes actores relevantes:
 
