@@ -14,5 +14,6 @@ A continuación, se presentan nuestros diagramas de secuencia, cada uno basado e
 
 # **Diagrama de Secuencia (Historia Usuario 4)**
 
-![Diagrama en blanco](https://github.com/user-attachments/assets/6dcd3273-1a70-4456-afd4-920c170ee35f)
+![Diagrama en blanco (1)](https://github.com/user-attachments/assets/8e54f9a3-31a6-4cbc-b78e-49d929bb4948)
+
 
