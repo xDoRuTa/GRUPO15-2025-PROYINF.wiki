@@ -5,3 +5,4 @@ Los elementos trabajados en el proyecto son los siguientes:
 * [Actores relevantes y Diagrama de contexto](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Modelo-de-dominio)
 * [Diagramas de secuencia](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Diagramas-de-Secuencia)
+* [Servicios](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Servicios)
