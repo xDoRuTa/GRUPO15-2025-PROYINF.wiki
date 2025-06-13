@@ -20,4 +20,6 @@ A continuación, se presentan nuestros diagramas de secuencia, cada uno basado e
 
 ![image](https://github.com/user-attachments/assets/3d345e1f-27a6-40d3-a161-2f709978feca)
 
+# **Diagrama de Secuencia (Historia Usuario 6)**
+
 
