@@ -6,4 +6,4 @@ Los elementos trabajados en el proyecto son los siguientes:
 * [Modelo de dominio](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Modelo-de-dominio)
 * [Diagramas de secuencia](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Diagramas-de-Secuencia)
 * [Servicios](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Servicios)
-* [Resultados finales] (https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Resultados-Finales)
+* [Resultados finales](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Resultados-Finales)
