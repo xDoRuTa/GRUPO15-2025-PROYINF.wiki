@@ -21,9 +21,9 @@ Ahora bien, ¿Fue un éxito?, de momento, creemos que este prototipo va bien enc
 Sin embargo, a nuestro proyecto aún le queda mucho por mejorar, pero logramos cumplir con gran parte de los objetivos propuestos inicialmente.      
 
 # **Funcionalidades y Matriz de Trazabilidad**
-A continuación, les presentamos nuestra Matriz de Trazabilidad en 2 formatos, descargable y link directo:
+A continuación, les presentamos nuestra **Matriz de Trazabilidad** en dos formatos: descargable y acceso directo en línea:
 
-[Matriz de Trazabilidad, descargable](https://github.com/user-attachments/files/20989184/Matriz.de.Trazabilidad.Analisis.1.xlsx)
+- [📥 Matriz de Trazabilidad — Formato descargable (.xlsx)](https://github.com/user-attachments/files/20989184/Matriz.de.Trazabilidad.Analisis.1.xlsx)
+- [🌐 Matriz de Trazabilidad — Acceso directo en línea](https://docs.google.com/spreadsheets/d/1skTQ8XlobK-_zWTXYlKmM4jzkcOtAAIasuN411QLAB8/edit?usp=sharing)
 
-[Matriz de Trazabilidad, link directo](https://docs.google.com/spreadsheets/d/1skTQ8XlobK-_zWTXYlKmM4jzkcOtAAIasuN411QLAB8/edit?usp=sharing)
-
+**Nota:** Recomendamos utilizar el acceso directo en línea, ya que el archivo descargable puede presentar desajustes de formato en algunos dispositivos.
