@@ -24,3 +24,6 @@ Sin embargo, a nuestro proyecto aún le queda mucho por mejorar, pero logramos c
 
 
 [Matriz de Trazabilidad (Analisis) (1).xlsx](https://github.com/user-attachments/files/20989184/Matriz.de.Trazabilidad.Analisis.1.xlsx)
+
+[Matriz de Trazabilidad (enlace a goggle sheets)]https://docs.google.com/spreadsheets/d/1skTQ8XlobK-_zWTXYlKmM4jzkcOtAAIasuN411QLAB8/edit?usp=sharing
+
