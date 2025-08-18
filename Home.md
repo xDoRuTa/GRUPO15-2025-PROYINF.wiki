@@ -7,3 +7,4 @@ Los elementos trabajados en el proyecto son los siguientes:
 * [Diagramas de secuencia](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Diagramas-de-Secuencia)
 * [Servicios](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Servicios)
 * [Resultados finales](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Resultados-Finales)
+* [Autoevaluación del proyecto (SEMAT, Alphas y Riesgos)](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto-usando-SEMAT,-Alphas-y-Riesgos)
