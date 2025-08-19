@@ -1,6 +1,6 @@
 ¡Bienvenido a la Wiki! 
 
-Los elementos trabajados en el proyecto son los siguientes:
+Los elementos trabajados en el proyecto son los siguientes (separados según semestre a la derecha):
 
 * [Objetivos y criterios de éxito](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Objetivos-y-criterios-de-exito)
 * [Actores relevantes y Diagrama de contexto](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
