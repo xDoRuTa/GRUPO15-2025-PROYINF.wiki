@@ -15,7 +15,7 @@ A continuación, se muestran los enfoques de autoevaluación del proyecto:
 # **Requirements:**
 ![requirements](https://github.com/user-attachments/assets/1a13c7b8-e99e-4fbc-a3fb-894acfbc2d3a)
 
-# **Alphas Prioritarios:**
+# **Alphas Prioritarios: **
 
 # **Riesgos:**
 
