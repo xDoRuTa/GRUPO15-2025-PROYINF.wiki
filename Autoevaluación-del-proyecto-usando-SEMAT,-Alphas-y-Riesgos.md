@@ -1,6 +1,6 @@
 A continuación, se muestran los enfoques de autoevaluación del proyecto: 
 
-#Stakeholders:
+# **Stakeholders:**
 ![stakeholder](https://github.com/user-attachments/assets/ab1af7b3-744d-4c96-8a8e-e95bac384a09)
 ![requirements](https://github.com/user-attachments/assets/1a13c7b8-e99e-4fbc-a3fb-894acfbc2d3a)
 ![team](https://github.com/user-attachments/assets/50b30940-733e-4f85-a55b-84e77e888f58)
