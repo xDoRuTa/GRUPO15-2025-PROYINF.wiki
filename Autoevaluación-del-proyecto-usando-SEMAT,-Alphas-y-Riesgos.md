@@ -35,7 +35,7 @@ _Medidas concretas y operacionales:_
 
 # **Riesgos:**
 
-1. La falta de contacto directo con el cliente puede generar que no se generen todos los requerimientos que este haya solicitado, lo cuál genera un alto impacto a la entrega del mismo, y sería altamente probable (alta ocurrencia) que generemos algo indeseado por el cliente. Las medidas a tomar serían agendar reuniones con el cliente y recoger retroalimentación para detectar problemas a tiempo. 
+1. La falta de contacto directo con el cliente puede provocar que no se generen todos los requerimientos que este haya solicitado, lo cuál genera un alto impacto a la entrega del mismo, y sería altamente probable (alta ocurrencia) que generemos algo indeseado por el cliente. Las medidas a tomar serían agendar reuniones con el cliente y recoger retroalimentación para detectar problemas a tiempo. 
 
 2. El incumplimiento de plazos puede ser uno de los riesgos que puede padecer el proyecto, generado por minimizar las tareas actuales. Lo anterior, genera   un alto impacto a la entrega y a los tiempos de la misma, con una probabilidad media de ocurrir. Se puede solventar este riesgo con una buena organización del equipo y los tiempos de cada integrante, priorizando la carga de cada uno, además de dar prioridad a las funciones más críticas. 
 
