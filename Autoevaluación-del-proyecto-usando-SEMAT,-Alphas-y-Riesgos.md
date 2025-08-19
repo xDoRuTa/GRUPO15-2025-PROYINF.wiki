@@ -21,14 +21,14 @@ De los Alphas propuestos, se ha decidido seleccionar los siguientes:
 
 1. Software Systems (Sistema de software): Se ha elegido este alpha, pues el desarrollo del sistema de software presenta un amplio margen de mejora respecto de lo que ya hemos trabajado, mejorando así la calidad de nuestra aplicación. Cabe añadir que, si bien el proyecto va bien encaminado y es mínimamente funcional, aún le quedan varias funciones necesarias que deben ser implementar.   
 
-Medidas concretas y operacionales: 
-* Mejorar la documentación del sistema.
-* Definir las funcionalidades y características que irán en la entrega final.
-* Revisar constantemente el software para reconocer y solucionar posibles errores del mismo.
+  _Medidas concretas y operacionales:_ 
+  * Mejorar la documentación del sistema.
+  * Definir las funcionalidades y características que irán en la entrega final.
+  * Revisar constantemente el software para reconocer y solucionar posibles errores del mismo.
 
 2. Work (Trabajo): Se ha elegido este alpha, pues un enfoque más centrado en el trabajo como tal nos permitirá terminar más pronto. Además, el tiempo que podremos ahorrar nos podría ser de utilidad para solventar aquellos aspectos más débiles de nuestro proyecto.
 
-Medidas concretas y operacionales: 
+_Medidas concretas y operacionales: _
 * Fijar mejor los tiempos de trabajo, optimizándolos lo mejor posible.
 * Realizar pruebas del software, con el fin de obtener resultados.
 * Acabar las tareas que no estén relacionadas con las tareas administrativas.
