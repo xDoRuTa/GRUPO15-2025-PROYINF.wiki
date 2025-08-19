@@ -2,13 +2,10 @@
 
 Los elementos trabajados en el proyecto son los siguientes:
 
-## 2025-1
 * [Objetivos y criterios de éxito](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Objetivos-y-criterios-de-exito)
 * [Actores relevantes y Diagrama de contexto](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Modelo-de-dominio)
 * [Diagramas de secuencia](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Diagramas-de-Secuencia)
 * [Servicios](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Servicios)
 * [Resultados finales](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Resultados-Finales)
-
-## 2025-2
 * [Autoevaluación del proyecto (SEMAT, Alphas y Riesgos)](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto-usando-SEMAT,-Alphas-y-Riesgos)
