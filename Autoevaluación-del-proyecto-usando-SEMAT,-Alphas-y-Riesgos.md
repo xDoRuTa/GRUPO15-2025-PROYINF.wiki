@@ -28,7 +28,7 @@ De los Alphas propuestos, se ha decidido seleccionar los siguientes:
 
 2. Work (Trabajo): Se ha elegido este alpha, pues un enfoque más centrado en el trabajo como tal nos permitirá terminar más pronto. Además, el tiempo que podremos ahorrar nos podría ser de utilidad para solventar aquellos aspectos más débiles de nuestro proyecto.
 
-_Medidas concretas y operacionales: _
+_Medidas concretas y operacionales:_
 * Fijar mejor los tiempos de trabajo, optimizándolos lo mejor posible.
 * Realizar pruebas del software, con el fin de obtener resultados.
 * Acabar las tareas que no estén relacionadas con las tareas administrativas.
