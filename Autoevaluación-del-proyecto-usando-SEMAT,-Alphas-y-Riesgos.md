@@ -71,4 +71,13 @@ _Medidas concretas y operacionales:_
 
    **Medidas:** Implementar pruebas de integración constantes, usar control de versiones (como Git) correctamente, y realizar revisiones de código periódicas.
 
+4. Dependencia excesiva de ciertos miembros del equipo:
+
+   **Descripción:** Algunas tareas críticas pueden depender de un integrante en particular. Esto se complica porque debemos balancear varias asignaturas y entregas al mismo tiempo. Si ese integrante se retrasa por su carga académica, el trabajo puede acumularse y afectar el avance del proyecto.
+
+   **Impacto:** Medio-alto, sobre todo si se acumulan tareas pendientes que retrasen la entrega final del proyecto.
+
+   **Probabilidad:** Media, ya que suele pasar que ciertas responsabilidades queden en manos de uno solo de nosotros.
+
+   **Medidas:** Documentar los procesos, compartir el conocimiento de los avances críticos entre todos, y rotar responsabilidades.
 
