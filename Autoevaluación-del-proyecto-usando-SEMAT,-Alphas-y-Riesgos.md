@@ -41,8 +41,34 @@ _Medidas concretas y operacionales:_
 
 # **Riesgos:**
 
-1. La falta de contacto directo con el cliente puede provocar que no se logre la realización de todos los requerimientos que este haya solicitado, lo cuál generaría un alto impacto a la entrega del mismo, y sería altamente probable (alta ocurrencia) que proporcionemos un producto indeseado al cliente. Las medidas a tomar serían agendar reuniones con el cliente y recoger retroalimentación para detectar problemas a tiempo. 
+1. Falta de contacto directo con el cliente:
 
-2. El incumplimiento de plazos puede ser uno de los riesgos que puede padecer el proyecto, generado por minimizar las tareas actuales. Lo anterior, provoca un alto impacto a la entrega y a los tiempos de la misma, con una probabilidad media de ocurrir. Se puede solventar este riesgo con una buena organización del equipo y de los tiempos de cada integrante, priorizando la carga de cada uno, además de dar prioridad a las funciones más críticas. 
+   **Descripción:** La falta de contacto directo con el cliente puede provocar que no se logre la realización de todos los requerimientos que este haya solicitado, lo cual generaría un alto impacto a la entrega del mismo, y sería altamente probable que proporcionemos un producto indeseado al cliente.
+
+   **Impacto:** Alto, porque afectaría la calidad y pertinencia del producto final.
+
+   **Probabilidad:** Alta, dado que la retroalimentación del cliente es limitada.
+
+   **Medidas:** Agendar reuniones con el cliente y recoger retroalimentación regularmente para detectar problemas a tiempo.
+
+2. Incumplimiento de plazos:
+
+   **Descripción:** El incumplimiento de plazos puede surgir al minimizar las tareas actuales o no priorizar correctamente las funciones críticas del proyecto.
+
+   **Impacto:** Alto, ya que retrasaría la entrega y podría afectar la funcionalidad completa del proyecto.
+
+   **Probabilidad:** Media, dependiendo de la organización y carga de trabajo de cada integrante.
+
+   **Medidas:** Mantener una buena organización del equipo y de los tiempos de cada integrante, priorizar la carga de cada uno y enfocarse primero en las funciones más críticas.
+
+3. Problemas de integración o compatibilidad del software:
+
+   **Descripción:** A medida que se agregan nuevas funcionalidades o se trabaja en diferentes módulos del sistema, puede surgir que estas no se integren correctamente, generando errores inesperados o incompatibilidades.
+
+   **Impacto:** Alto, porque puede retrasar la entrega y afectar la funcionalidad del software.
+
+   **Probabilidad:** Media, dependiendo de cuán coordinado esté el desarrollo entre los integrantes.
+
+   **Medidas:** Implementar pruebas de integración constantes, usar control de versiones (como Git) correctamente, y realizar revisiones de código periódicas.
 
 
