@@ -9,7 +9,9 @@ Actores externos:
 * Google Classroom: La página de google para llevar un curso de clase.
 
 Actores Internos:
+
 * Docentes: Quienes suben las preguntas y ensayos a la pagina. 
 * Alumnos: Quienes usan la plataforma para rendir ensayos.
 * Gestor: Gestiona las cuentas de los usuarios.
 
+<img width="1113" height="801" alt="image" src="https://github.com/user-attachments/assets/fd86ab52-ca68-4ffd-93f3-6567a70f131c" />
