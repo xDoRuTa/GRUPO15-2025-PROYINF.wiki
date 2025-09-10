@@ -21,6 +21,7 @@ Externos:
 
 Internos:
 
+* De momento, no se identifica algún actor interno.
 
 El nuevo diagrama de contexto del proyecto sería:
 
