@@ -15,3 +15,17 @@ Las metas que se buscan lograr en base a nuestros objetivos:
 * Un incremento en los puntajes de los alumnos que rindan los ensayos, con un aumento promedio del 10%
 
 * Reducir en un 33% el tiempo que los docentes invierten en crear materiales de preparación, mediante herramientas automatizadas de carga y reutilización de preguntas.
+
+_**Nuevos objetivos y criterios de éxito (actualización 2025-2)**_
+
+Para el segundo semestre de este año (2025), el cliente ha solicitado algunas actualizaciones respecto al proyecto, teniendo que replantear nuevos objetivos y por tanto una nueva forma de determinar los criterios de éxito de los mismos. Aquí se plantea aquellos considerados como de mayor prioridad para el cliente, y por tanto, del proyecto:
+
+* La implementación de un sistema de métricas, permitiendo ver el desempeño por pregunta y el historial de cada una de estas.
+
+* La actualización del banco de preguntas reutilizable, permitiendo catalogar a las preguntas como "libres" para su uso por parte del alumnado.
+
+* La carga de datos de los resultados de la institución, proviniendo estos desde la base de datos abierta del Mineduc.
+
+* La integración de nuestro sistema a Google classroom, permitiendo conectar datos y enlaces entre ambos sistemas.  
+
+
