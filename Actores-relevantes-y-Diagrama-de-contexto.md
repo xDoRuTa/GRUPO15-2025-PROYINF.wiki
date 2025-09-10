@@ -24,4 +24,5 @@ Internos:
 
 El nuevo diagrama de contexto del proyecto sería:
 
-<img width="4542" height="3420" alt="Diagrama de contexto (1)" src="https://github.com/user-attachments/assets/825ce72d-b95c-4541-bcd2-3e7faa197017" />
+![Diagrama de contexto](https://github.com/user-attachments/assets/59871f25-2d18-4370-971c-57d96eddc832)
+
