@@ -5,7 +5,8 @@ A continuación, se muestra nuestro diagrama de contexto del proyecto:
 Se consideran los siguientes actores relevantes:
 
 Actores externos: 
-* Sistema de autenticación: API de gestión de cuentas de usuario
+* Sistema de autenticación: API de gestión de cuentas de usuario.
+* Google Classroom: La página de google para llevar un curso de clase.
 
 Actores Internos:
 * Docentes: Quienes suben las preguntas y ensayos a la pagina. 
