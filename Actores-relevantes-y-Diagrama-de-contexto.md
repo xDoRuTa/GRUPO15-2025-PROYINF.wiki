@@ -6,12 +6,22 @@ Se consideran los siguientes actores relevantes:
 
 Actores externos: 
 * Sistema de autenticación: API de gestión de cuentas de usuario.
-* Google Classroom: La página de google para llevar un curso de clase.
 
 Actores Internos:
 
 * Docentes: Quienes suben las preguntas y ensayos a la pagina. 
 * Alumnos: Quienes usan la plataforma para rendir ensayos.
 * Gestor: Gestiona las cuentas de los usuarios.
+
+_**Nuevos actores**_
+
+Externos:
+
+* Google Classroom: La página de google para llevar un curso de clase.
+
+Internos:
+
+
+El nuevo diagrama de contexto del proyecto sería:
 
 <img width="1113" height="801" alt="image" src="https://github.com/user-attachments/assets/fd86ab52-ca68-4ffd-93f3-6567a70f131c" />
