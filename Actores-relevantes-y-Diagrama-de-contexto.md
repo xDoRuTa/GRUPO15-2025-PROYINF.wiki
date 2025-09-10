@@ -27,3 +27,6 @@ El nuevo diagrama de contexto del proyecto sería:
 
 ![Diagrama de contexto](https://github.com/user-attachments/assets/59871f25-2d18-4370-971c-57d96eddc832)
 
+Se ha decidido que google classroom es un agente externo a nuestro sistema, pues si bien no es tan directo como google firebase, el sistema es el que asigna a un curso a rendir un ensayo, por tanto interactúa con el sistema de forma indirecta.
+
+
