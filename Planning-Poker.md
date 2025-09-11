@@ -1,1 +1,1 @@
-Se uso la pagina
+Se uso la pagina [https://play.planningpoker.com/play/game/2dBQJvzdNud3FY7lpgJ67rUYPJgOHmUx]
