@@ -10,3 +10,4 @@ Los elementos trabajados en el proyecto son los siguientes (separados según sem
 * [Resultados finales](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Resultados-Finales)
 * [Autoevaluación del proyecto (SEMAT, Alphas y Riesgos)](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto-usando-SEMAT,-Alphas-y-Riesgos)
 * [Diagrama del proceso descrito por el cliente](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Diagrama-del-Proceso-descrito-por-el-cliente)
+* [Planning Poker](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/_new)
