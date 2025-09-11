@@ -8,3 +8,4 @@
 
 ## 2025-2
 * [Autoevaluación del proyecto (SEMAT, Alphas y Riesgos)](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto-usando-SEMAT,-Alphas-y-Riesgos)
+* [Diagrama del proceso descrito por el cliente](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Diagrama-del-Proceso-descrito-por-el-cliente)
