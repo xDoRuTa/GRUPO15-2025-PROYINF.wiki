@@ -62,5 +62,6 @@ Votos: Sebastian Jaña 8, Domingo Ruiz_tagle 8, Nicolás Ortiz 8, Ignacio Cassan
 Consenso: 8.
 
 Para realizar esta historia de usuario, creemos que será similar a la implementación de Firebase a nuestro sistema, por tanto no consideramos que sea demasiado complejo de realizar. Sin embargo, si su implementación/vinculación dista mucho de la de Firebase, se puede complicar. 
-|-------------------------------------------------------------------(0)-------------------------------------------------------------------|
+
+|--------------------------------------------------------------------------------------------------------------------------------------|
 
