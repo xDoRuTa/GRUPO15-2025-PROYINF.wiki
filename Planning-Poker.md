@@ -6,3 +6,41 @@ Como base, se usaron las siguientes [instrucciones](https://asana.com/es/resourc
 Se hace uso de la escala fibonacci y se obtienen los resultados a continuación:
 
 <img width="782" height="382" alt="image" src="https://github.com/user-attachments/assets/4940fc07-f822-4d85-985a-cfde756d91fa" />
+
+
+|-------------------------------------------------------------------(0)-------------------------------------------------------------------| 
+HU007: Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión: Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
+Votos: 
+
+Consenso: ,
+
+|-------------------------------------------------------------------(0)-------------------------------------------------------------------| 
+HU008: Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión: Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
+Votos: 
+
+Consenso: 
+
+|-------------------------------------------------------------------(0)-------------------------------------------------------------------| 
+HU009: Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión: Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
+Votos: 
+
+Consenso: 
+
+|-------------------------------------------------------------------(0)-------------------------------------------------------------------| 
+HU010: Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión: Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
+Votos: 
+
+Consenso: , 
+
+|-------------------------------------------------------------------(0)-------------------------------------------------------------------| 
+HU011: Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión: Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
+Votos: 
+
+Consenso: , 
+|-------------------------------------------------------------------(0)-------------------------------------------------------------------|
+
