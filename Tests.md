@@ -1,8 +1,8 @@
-#Endpoint de creacion de preguntas
+# Endpoint de creacion de preguntas
 
 | Input | Output | Contexto |
 |-------|--------|----------|
 
-#Endpoint de ?
+# Endpoint de ?
 | Input | Output | Contexto |
 |-------|--------|----------|
