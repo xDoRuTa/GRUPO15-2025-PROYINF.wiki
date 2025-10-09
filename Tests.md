@@ -4,8 +4,8 @@
 
 | Caso de Prueba | Input | Output | Contexto |
 |-------|-------|--------|----------|
-|Creación de pregunta sin incluir materia| "texto": "¿Cuál es la capital de Chile?", "materia":, "alternativaA": "Santiago", "alternativaB": "Buenos Aires", "alternativaC": "Lima", "alternativaD": "La Paz", "correcta": "A", "libre": false | Código 400, Bad Request. | Fallo a la hora de crear pregunta, esto por falta de materia. |
-|Creación de pregunta con todos los cuadros necesarios rellenados| "texto": "¿Cuál es la capital de Chile?", "materia": "HCS", "alternativaA": "Santiago", "alternativaB": "Buenos Aires", "alternativaC": "Lima", "alternativaD": "La Paz", "correcta": "A", "libre": false | Código 201, Creado. | Exito a la hora de crear pregunta. |
+|Creación de pregunta sin incluir materia.| "texto": "¿Cuál es la capital de Chile?", "materia":, "alternativaA": "Santiago", "alternativaB": "Buenos Aires", "alternativaC": "Lima", "alternativaD": "La Paz", "correcta": "A", "libre": false | Código 400, Bad Request. | Fallo a la hora de crear pregunta, esto por falta de materia. |
+|Creación de pregunta con todos los cuadros necesarios rellenados.| "texto": "¿Cuál es la capital de Chile?", "materia": "HCS", "alternativaA": "Santiago", "alternativaB": "Buenos Aires", "alternativaC": "Lima", "alternativaD": "La Paz", "correcta": "A", "libre": false | Código 201, Creado. | Exito a la hora de crear pregunta. |
 
 ### Evidencia:
 <img width="1486" height="317" alt="a" src="https://github.com/user-attachments/assets/4c4dc183-0c7a-456a-a115-098a51f44128" />
