@@ -15,9 +15,9 @@
 
 
 ## Endpoint de ?
-| Input | Output | Contexto |
-|-------|--------|----------|
-| | | |
-| | | |
+| Caso de Prueba | Input | Output | Contexto |
+|-------|-------|--------|----------|
+| | | | |
+| | | | |
 
 ### Evidencia:
