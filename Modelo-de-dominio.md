@@ -1,3 +1,6 @@
 A continuación, se muestra nuestro modelo de dominio del proyecto: 
 
-![Modelo de dominio](https://github.com/user-attachments/assets/fa836b2e-5013-43f9-bb8d-49d68333efeb)
+![Modelo de dominio]
+<img width="1760" height="1360" alt="Modelo de dominio" src="https://github.com/user-attachments/assets/8a4abc35-717c-4acf-9ac4-51542a2233a4" />
+
+
