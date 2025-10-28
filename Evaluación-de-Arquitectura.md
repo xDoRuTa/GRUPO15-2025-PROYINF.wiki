@@ -10,11 +10,11 @@
 
 ### Concern 2: Gestión segura de roles y permisos
 
--   **Atributo de calidad:** Seguridad (Autenticación y Autorización) + Interoperabilidad (integración con sistemas de autenticación).
+-   **Atributo de calidad:** Seguridad (Autenticación y Autorización) + integración con sistemas de autenticación.
 -   **Impacto en arquitectura:**
-    -   Se delega la **autenticación** a un servicio externo y robusto: **Firebase Authentication**. Esto reduce la complejidad y la superficie de ataque del sistema propio.
-    -   Se debe implementar un servicio de **autorización** en el backend (ej: RBAC - Role-Based Access Control) a través de un *middleware* que valide el token y el rol del usuario en cada petición a rutas protegidas (ej. creación de preguntas).
--   **Riesgo:** Una **lógica de autorización débil o implementada solo en el frontend** es el principal riesgo de seguridad. Un usuario podría saltarse la interfaz y llamar a la API directamente. Además, si la granularidad de roles crece, existe el riesgo de una **sobrecarga de permisos** difícil de mantener.
+    -   Se delega la **autenticación** a un servicio externo: **Firebase Authentication**. Esto reduce la complejidad y la superficie de ataque del sistema propio.
+    -   Se debe implementar un servicio de **autorización** en el backend que valide el token y el rol del usuario en cada petición a rutas protegidas (ej. creación de preguntas).
+-   **Riesgo:** Una **lógica de autorización débil o implementada solo en el frontend** es el principal riesgo de seguridad. Un usuario podría saltarse la interfaz y llamar a la API directamente. Además, existe el riesgo de una **sobrecarga de permisos** difícil de mantener si la aplicación se expande de manera imprevista.
 
 ---
 
@@ -22,6 +22,6 @@
 
 -   **Atributo de calidad:** Mantenibilidad + Escalabilidad.
 -   **Impacto en arquitectura:**
-    -   El uso de **Docker y `docker-compose`** encapsula el entorno, garantizando consistencia y facilitando la incorporación de nuevos desarrolladores y el despliegue a producción.
-    -   La elección de una **base de datos relacional (PostgreSQL)** con un esquema normalizado permite que el "Banco de Preguntas" crezca de manera ordenada y que se puedan agregar nuevas entidades (como materias o tipos de pregunta) sin reestructuraciones masivas.
--   **Riesgo:** Se identificó una **deuda técnica crítica**: la necesidad de reiniciar el servidor para actualizar ensayos. Esto viola el principio de mantenibilidad y sugiere una implementación estática que debe ser **refactorizada urgentemente** para que los ensayos sean gestionados dinámicamente desde la base de datos.
+    -   El uso de **Docker y `docker-compose`**, garantiza consistencia y facilita la incorporación de nuevos desarrolladores y el despliegue a producción.
+    -   La elección de **PostgreSQL** permite que el "Banco de Preguntas" crezca de manera ordenada y que se puedan agregar nuevas entidades (como materias o tipos de pregunta) sin reestructuraciones masivas.
+-   **Riesgo:** Se identificó la necesidad de reiniciar el servidor para actualizar ensayos. Sugiere una implementación para que los ensayos sean gestionados dinámicamente desde la base de datos.
