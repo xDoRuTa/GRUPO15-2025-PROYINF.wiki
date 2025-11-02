@@ -22,7 +22,7 @@ _**HU10 : Resolución preguntas libres.**_
 	Rationale:
 
 		*  Mejor experiencia de usuario (del alumno más bien). 
-         *  Más rapidez en el aprendizaje del alumno
+        *  Más rapidez en el aprendizaje del alumno
 
 
 _**HU 12: Conexión con Classroom**_
