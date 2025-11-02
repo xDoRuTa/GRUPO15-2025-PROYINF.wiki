@@ -21,7 +21,8 @@ _**HU10 : Resolución preguntas libres.**_
 
 	Rationale:
 
-		*  
+		*  Mejor experiencia de usuario (del alumno más bien).
+                *  Más rapidez en el aprendizaje del alumno
 
 
 _**HU 12: Conexión con Classroom**_
@@ -43,4 +44,6 @@ _**HU 12: Conexión con Classroom**_
 
 	Rationale:
 	
-		*
+		* Mejor organización del sistema de asignación.
+                * Más flexibilidad a la hora de asignar ensayos a un curso.
+                * Sistema más sólido gracias al respaldo de Classroom.
