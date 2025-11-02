@@ -46,4 +46,3 @@ _**HU 12: Conexión con Classroom**_
 	
 		* Mejor organización del sistema de asignación.
                 * Más flexibilidad a la hora de asignar ensayos a un curso.
-                * Sistema más sólido gracias al respaldo de Classroom.
