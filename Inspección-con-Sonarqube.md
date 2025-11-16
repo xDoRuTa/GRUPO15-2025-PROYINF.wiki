@@ -1,4 +1,4 @@
-### Quality Issue N°1
+## Quality Issue N°1
 
 
-### Quality Issue N°2
+## Quality Issue N°2
