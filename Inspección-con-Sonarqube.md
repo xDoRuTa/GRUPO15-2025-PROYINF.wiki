@@ -18,7 +18,11 @@ Afecta significativamente la mantenibilidad y claridad del código, aunque no im
 
 ### Descripción:
 
-a
+El archivo backend/.env contiene el secreto de cliente de Google (GOOGLE_CLIENT_SECRET) escrito de forma directa en el código. Aunque los archivos .env suelen usarse para configuraciones sensibles, si este archivo se incluye en el control de versiones o se expone accidentalmente, el secreto queda comprometido.
+
+Las credenciales de OAuth, como el client secret, deben tratarse como información confidencial y no deben formar parte del código ni de archivos versionados. Su exposición puede permitir que terceros autoricen solicitudes en nombre de la aplicación ante las APIs de Google, lo que representa un riesgo de seguridad.
+
+
 
 ### Severidad:
 
