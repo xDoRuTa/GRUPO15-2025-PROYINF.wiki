@@ -15,3 +15,4 @@ Los elementos trabajados en el proyecto son los siguientes (separados según sem
 * [Iteración de HUs](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Iteraci%C3%B3n-de-HUs)
 * [Evaluación de Arquitectura](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)
 * [Nuevo Planning Poker](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Nuevo-Planning-Poker)
+* [Inspección de Código con SonarQube](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Inspecci%C3%B3n-con-Sonarqube)
