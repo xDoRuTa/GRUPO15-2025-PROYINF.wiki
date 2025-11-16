@@ -14,3 +14,4 @@ Los elementos trabajados en el proyecto son los siguientes (separados según sem
 * [Tests de funcionamiento](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Tests)
 * [Iteración de HUs](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Iteraci%C3%B3n-de-HUs)
 * [Evaluación de Arquitectura](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)
+* [Nuevo Planning Poker](https://github.com/xDoRuTa/GRUPO15-2025-PROYINF.wiki.git)
