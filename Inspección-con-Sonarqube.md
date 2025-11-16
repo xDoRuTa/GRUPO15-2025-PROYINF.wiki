@@ -7,8 +7,8 @@ Se identificó una oportunidad de mejora en la calidad del código relacionada c
 
 En lugar de encapsular la operación asíncrona en una función, se recomienda utilizar directamente top-level await, disponible en entornos modernos de JavaScript. Esto permite escribir código más limpio, directo y fácil de entender, además de evitar posibles problemas de manejo de errores asociados a envoltorios innecesarios.
 
-### Severidad:
+###Severidad:
 
 Afecta significativamente la mantenibilidad y claridad del código, aunque no implica un fallo funcional inmediato.
 
-## Quality Issue N°2
+##Quality Issue N°2
