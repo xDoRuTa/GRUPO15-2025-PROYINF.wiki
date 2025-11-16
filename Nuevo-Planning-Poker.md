@@ -29,6 +29,7 @@ Votos: Sebastian Jaña 5, Domingo Ruiz_tagle 5, Nicolás Ortiz 5, Ignacio Cassan
 Consenso: 5. 
 
 Como se dijo en un principio, era una de las más simples de implementar, no nos tomo mucho tiempo hacer los cambios debidos en el apartado de creación y subida de preguntas.
+
 |--------------------------------------------------------------------------------------------------------------------------------------| 
 HU10: Resolución preguntas "libres" (Nota: Fue 8 al final)
 
