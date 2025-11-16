@@ -22,4 +22,11 @@ a
 
 ### Severidad:
 
-a
+Representa una vulnerabilidad crítica que compromete la seguridad del sistema y requiere atención inmediata.
+
+Impacto potencial:
+
+Acceso no autorizado a datos de usuarios.
+Posibilidad de suplantación de identidad de la aplicación.
+Modificación de datos o ejecución de acciones maliciosas en nombre de los usuarios.
+Violación de políticas de seguridad y posibles consecuencias legales o de confianza.
