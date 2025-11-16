@@ -12,6 +12,10 @@ En lugar de encapsular la operación asíncrona en una función, se recomienda u
 
 Afecta significativamente la mantenibilidad y claridad del código, aunque no implica un fallo funcional inmediato.
 
+### Recomendaciones que consideraremos:
+
+Ninguna, lo dejaremos así para evitar problemas.
+
 ## Quality Issue N°2
 <img width="641" height="172" alt="image" src="https://github.com/user-attachments/assets/f451b2ff-c19c-45b7-9313-40435b6fc9d1" />
 <img width="1114" height="238" alt="image" src="https://github.com/user-attachments/assets/8412bb54-4ec6-480c-9f39-0ada741540ae" />
