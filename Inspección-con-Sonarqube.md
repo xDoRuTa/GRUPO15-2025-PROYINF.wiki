@@ -34,3 +34,9 @@ Impacto potencial:
 - Posibilidad de suplantación de identidad de la aplicación.
 - Modificación de datos o ejecución de acciones maliciosas en nombre de los usuarios.
 - Violación de políticas de seguridad y posibles consecuencias legales o de confianza.
+
+### Recomendaciones que consideraremos:
+
+"Revoke any leaked secrets and remove them from the application source code. Before revoking the secret, ensure that no other applications or processes are using it. Other usages of the secret will also be impacted when the secret is revoked."
+- Se eliminara el token comprometido
+- Se eliminara cualquier traza del token en el historial reciente del repositorio.
