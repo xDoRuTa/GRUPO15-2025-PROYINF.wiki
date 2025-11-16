@@ -44,3 +44,8 @@ Impacto potencial:
 "Revoke any leaked secrets and remove them from the application source code. Before revoking the secret, ensure that no other applications or processes are using it. Other usages of the secret will also be impacted when the secret is revoked."
 - Se eliminara el token comprometido
 - Se eliminara cualquier traza del token en el historial reciente del repositorio.
+
+## Versionamiento
+
+Se uso este código para versionar:
+<img width="1402" height="66" alt="image" src="https://github.com/user-attachments/assets/b5fd4d55-e91f-4e28-9f99-d66d1710f5f0" />
